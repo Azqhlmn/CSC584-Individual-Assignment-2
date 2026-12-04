@@ -1,0 +1,12 @@
+<nav class="navbar">
+    <div class="nav-inner">
+        <a href="index.html" class="brand">
+            <div class="brand-logo"><i class="bi bi-person-vcard"></i></div>
+            <div>ProfileHub<small>Student Profile Management</small></div>
+        </a>
+        <div class="nav-links">
+            <a href="index.html"><i class="bi bi-plus-circle"></i><span>Add Profile</span></a>
+            <a href="ProfileServlet?action=list" class="${param.action == 'list' || empty param.action ? 'active' : ''}"><i class="bi bi-people"></i><span>All Profiles</span></a>
+        </div>
+    </div>
+</nav>

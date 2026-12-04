@@ -1,0 +1,15 @@
+<div id="deleteModal" class="modal-backdrop" onclick="if (event.target === this) closeDeleteModal()">
+    <div class="modal">
+        <div class="modal-icon"><i class="bi bi-trash3"></i></div>
+        <h3>Delete this profile?</h3>
+        <p>You are about to permanently remove <strong id="deleteName"></strong>. This cannot be undone.</p>
+        <form action="ProfileServlet" method="POST" class="modal-actions">
+            <input type="hidden" name="action" value="delete">
+            <input type="hidden" name="studentID" id="deleteId">
+            <button type="button" class="btn btn-light" onclick="closeDeleteModal()">Cancel</button>
+            <button type="submit" class="btn btn-danger"><i class="bi bi-trash3"></i> Yes, delete</button>
+        </form>
+    </div>
+</div>
+<div id="toast" class="toast"><i></i><span class="toast-text"></span></div>
+<footer>CSC584 Individual Assignment 2 &middot; Profile Management System</footer>
